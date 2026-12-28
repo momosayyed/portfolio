@@ -352,12 +352,29 @@
     "result": [
       "How it is built",
       [
-        "It starts from an open-source project, ai-job-search (MIT licence). I defined the sources, the filter rules, the scoring and the checks, and developed the rest with the help of AI.",
+        "It starts from an open-source project, ai-job-search (MIT licence). I defined the target employers, the filter criteria, the scoring and the checks, then developed it with the help of AI.",
         "It runs on my computer once a week. The code and my application data stay private, but I am happy to talk about it in an interview."
       ]
     ],
     "toolsList": "Python, JavaScript, Playwright, language models, XeLaTeX",
-    "figsTitle": "",
-    "figs": []
+    "figsTitle": "The first full search",
+    "figs": [
+      [
+        "7,100",
+        "openings read, in December 2026"
+      ],
+      [
+        "51",
+        "employers followed"
+      ],
+      [
+        "97%",
+        "of openings set aside by rules, without AI"
+      ],
+      [
+        "40",
+        "openings scored a day at most, to limit the cost"
+      ]
+    ]
   }
 }

@@ -352,12 +352,29 @@
     "result": [
       "Comment il est construit",
       [
-        "Il part d’un projet open source, ai-job-search (licence MIT). J’ai défini les sources, les règles de tri, le calcul de la note et les contrôles, et j’ai développé le reste avec l’aide d’une IA.",
+        "Il part d’un projet open source, ai-job-search (licence MIT). J’ai défini les employeurs visés, les critères de tri, le calcul de la note et les contrôles, puis je l’ai développé avec l’aide d’une IA.",
         "Il tourne sur mon ordinateur une fois par semaine. Le code et mes données de candidature restent privés, mais j’en parle volontiers en entretien."
       ]
     ],
     "toolsList": "Python, JavaScript, Playwright, modèles de langage, XeLaTeX",
-    "figsTitle": "",
-    "figs": []
+    "figsTitle": "La première recherche complète",
+    "figs": [
+      [
+        "7 100",
+        "offres lues, en décembre 2026"
+      ],
+      [
+        "51",
+        "employeurs suivis"
+      ],
+      [
+        "97 %",
+        "des offres écartées par des règles, sans IA"
+      ],
+      [
+        "40",
+        "offres notées par jour au maximum, pour limiter le coût"
+      ]
+    ]
   }
 }
