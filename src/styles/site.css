@@ -62,11 +62,12 @@ main > section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .numbers .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 2rem; margin-bottom: 0; }
 .numbers .figs { margin-top: 2.2rem; }
 .numbers .figs dt { font-size: clamp(2.8rem, 6vw, 4.5rem); }
-.steps { padding-top: 0 !important; }
+.numbers + .steps { padding-top: 0; }
 .stack { color: var(--soft); }
 .stack span { font-weight: 650; color: var(--ink); margin-right: .4em; }
 
 .project { background: var(--tint); }
+.project.plain { background: none; }
 .project .wrap { display: grid; gap: 2.5rem 4rem; align-items: center; }
 .project p { margin-top: 1rem; }
 figure svg { width: 100%; height: auto; display: block; }
@@ -76,6 +77,9 @@ figure svg { width: 100%; height: auto; display: block; }
 .odd circle { fill: var(--tint); stroke: var(--ink); stroke-width: 4; }
 .ips rect { fill: var(--ink); }
 .bad { fill: var(--tint); stroke: var(--ink); stroke-width: 5; }
+.kept-links line { stroke: var(--link); stroke-width: 2.5; }
+.out circle { fill: none; stroke: var(--line); stroke-width: 1.5; }
+.axis text { fill: var(--soft); font: 400 20px var(--text); }
 .att { stroke: var(--link); opacity: .55; }
 .key { display: flex; gap: 1.5rem; margin-top: 1rem !important; }
 .key i { display: inline-block; width: .8em; height: .8em; margin-right: .5em; background: var(--ink); }

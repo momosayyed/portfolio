@@ -18,7 +18,7 @@
     ],
     [
       "projet",
-      "Projet"
+      "Projets"
     ],
     [
       "contact",
@@ -152,6 +152,20 @@
     "figure": "Schéma d’illustration. À gauche, des adresses IP utilisées par quelques comptes chacune. À droite, une seule adresse qui en essaie beaucoup.",
     "ip": "adresse IP",
     "acc": "comptes"
+  },
+  "engine": {
+    "title": "Un moteur pour chercher un emploi",
+    "text": [
+      "Je cherche un poste dans la data, et les offres sont dispersées sur des dizaines de sites d’entreprises. J’ai donc monté un moteur qui les lit chaque semaine et écarte celles qui ne me correspondent pas, en donnant toujours la raison.",
+      "Pour celles qui restent, il calcule une note et prépare un brouillon de CV et de lettre. Je relis tout et j’envoie moi-même."
+    ],
+    "stack": "Python, JavaScript, modèles de langage",
+    "link": "Voir comment il fonctionne",
+    "path": "projets/moteur-emploi/",
+    "figure": "Schéma d’illustration. À gauche, toutes les offres lues. Au centre, celles qui passent les filtres. À droite, celles qui méritent une candidature.",
+    "found": "lues",
+    "passed": "à étudier",
+    "kept": "retenues"
   },
   "about": {
     "eduTitle": "Formation",
@@ -287,5 +301,63 @@
         "dimensions par vecteur, réduites à 2 pour la visualisation"
       ]
     ]
+  },
+  "enginePage": {
+    "title": "Un moteur pour chercher un emploi",
+    "description": "Projet personnel : un moteur qui lit les offres des sites carrières, les filtre, les note et prépare des brouillons de candidature.",
+    "back": "Retour à l’accueil",
+    "lead": "Projet personnel, commencé en décembre 2026 et utilisé pour ma propre recherche.",
+    "problem": [
+      "Le problème",
+      [
+        "Les offres sont réparties sur des dizaines de sites. Beaucoup demandent plusieurs années d’expérience, sont dans une autre ville ou se révèlent être un stage. Je voulais passer mon temps sur les candidatures, pas sur le tri."
+      ]
+    ],
+    "why": [
+      "Des règles avant l’IA",
+      [
+        "Un modèle de langage coûte cher et peut se tromper. Le moteur commence donc par des règles simples : contrat, lieu, expérience, métier. Le modèle ne lit que ce qui reste, et chaque exigence qu’il relève doit citer une phrase de l’offre. Un script vérifie que la phrase existe."
+      ]
+    ],
+    "stepsTitle": "De l’offre au brouillon",
+    "steps": [
+      [
+        "Chercher",
+        "Un script interroge les flux publics des sites carrières, lentement et sans doublon. Les sites dont les conditions interdisent les robots sont exclus."
+      ],
+      [
+        "Filtrer",
+        "Des règles écartent les offres hors critères. Chaque refus garde sa raison et la phrase qui l’explique."
+      ],
+      [
+        "Noter",
+        "Le modèle extrait les exigences de l’offre. La note sur 100 est calculée par un script, pas par le modèle."
+      ],
+      [
+        "Rédiger",
+        "À ma demande, il adapte mon CV et ma lettre, uniquement à partir d’une liste de faits vérifiés."
+      ],
+      [
+        "Contrôler",
+        "Un second passage cherche tout chiffre, outil ou titre absent de cette liste. Un brouillon douteux est bloqué."
+      ]
+    ],
+    "role": [
+      "Ce qu’il ne fait pas",
+      [
+        "Il n’envoie rien. Il peut préremplir un formulaire, mais il s’arrête avant le bouton d’envoi et laisse vides les questions sur le salaire, la disponibilité ou le droit au travail.",
+        "Le texte d’une offre est traité comme une donnée, jamais comme une instruction : une annonce qui essaierait de donner des ordres au modèle ne peut rien déclencher."
+      ]
+    ],
+    "result": [
+      "Comment il est construit",
+      [
+        "Il part d’un projet open source, ai-job-search (licence MIT). J’ai défini les sources, les règles de tri, le calcul de la note et les contrôles, et j’ai développé le reste avec l’aide d’une IA.",
+        "Il tourne sur mon ordinateur une fois par semaine. Le code et mes données de candidature restent privés, mais j’en parle volontiers en entretien."
+      ]
+    ],
+    "toolsList": "Python, JavaScript, Playwright, modèles de langage, XeLaTeX",
+    "figsTitle": "",
+    "figs": []
   }
 }

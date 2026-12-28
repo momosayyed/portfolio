@@ -1,18 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
 import Graph from './Graph.astro';
+import Funnel from './Funnel.astro';
 import Figures from './Figures.astro';
 import Attention from './Attention.astro';
-const { t, other } = Astro.props;
+// id : 'project' (connexions suspectes) ou 'engine' (moteur d'emploi).
+const { t, other, id = 'project' } = Astro.props;
+const Fig = id === 'engine' ? Funnel : Graph;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-const p = t.projectPage;
-const paths = { [t.lang]: t.project.path, [other.lang]: other.project.path };
+const card = t[id];
+const p = t[id + 'Page'];
+const paths = { [t.lang]: card.path, [other.lang]: other[id].path };
 ---
 <Base t={{ ...t, title: `${p.title}, Mohammad Alsayyed Ahmad`, description: p.description }} paths={paths}>
   <header class="hero">
     <nav class="top wrap" aria-label={t.navLabel}>
       <a href={base + (t.lang === 'fr' ? '' : 'en/')}>{p.back}</a>
-      <a class="lang" href={base + other.project.path} lang={other.lang} hreflang={other.lang}>{t.otherLabel}</a>
+      <a class="lang" href={base + other[id].path} lang={other.lang} hreflang={other.lang}>{t.otherLabel}</a>
     </nav>
     <div class="wrap head"><h1>{p.title}</h1><p class="lead">{p.lead}</p></div>
   </header>
@@ -21,18 +25,18 @@ const paths = { [t.lang]: t.project.path, [other.lang]: other.project.path };
       <div><h2>{p.problem[0]}</h2>{p.problem[1].map((x) => <p>{x}</p>)}</div>
       <div><h2>{p.why[0]}</h2>{p.why[1].map((x) => <p>{x}</p>)}</div>
     </section>
-    <section class="project"><figure class="wrap wide"><Graph p={t.project} /><figcaption>{t.project.figure}</figcaption></figure></section>
-    <section class="wrap numbers">
+    <section class="project"><figure class="wrap wide"><Fig p={card} /><figcaption>{card.figure}</figcaption></figure></section>
+    {p.figs.length > 0 && <section class="wrap numbers">
       <h2>{p.figsTitle}</h2>
       <Figures items={p.figs} />
-    </section>
+    </section>}
     <section class="wrap steps">
       <h2>{p.stepsTitle}</h2>
       <ol class="chain five">{p.steps.map(([h, x]) => <li><h3>{h}</h3><p>{x}</p></li>)}</ol>
     </section>
     <section class="project"><div class="wrap">
       <div><h2>{p.role[0]}</h2>{p.role[1].map((x) => <p>{x}</p>)}</div>
-      <figure><Attention label={p.attFigure} /><figcaption>{p.attFigure}</figcaption></figure>
+      {p.attFigure && <figure><Attention label={p.attFigure} /><figcaption>{p.attFigure}</figcaption></figure>}
     </div></section>
     <section class="wrap result">
       <h2>{p.result[0]}</h2>{p.result[1].map((x) => <p>{x}</p>)}
