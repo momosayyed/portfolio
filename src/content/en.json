@@ -18,7 +18,7 @@
     ],
     [
       "projet",
-      "Project"
+      "Projects"
     ],
     [
       "contact",
@@ -153,6 +153,20 @@
     "ip": "IP address",
     "acc": "accounts"
   },
+  "engine": {
+    "title": "An engine for finding a job",
+    "text": [
+      "I am looking for a data role, and the openings are spread over dozens of company sites. So I put together an engine that reads them every week and sets aside the ones that don’t suit me, always with the reason.",
+      "It scores what is left and drafts a CV and a letter. I check everything and send it myself."
+    ],
+    "stack": "Python, JavaScript, language models",
+    "link": "See how it works",
+    "path": "en/projects/job-engine/",
+    "figure": "Illustration. On the left, every opening it reads. In the middle, the ones that pass the filters. On the right, the ones worth an application.",
+    "found": "read",
+    "passed": "to review",
+    "kept": "kept"
+  },
   "about": {
     "eduTitle": "Education",
     "edu": [
@@ -285,6 +299,81 @@
       [
         "64",
         "dimensions per vector, reduced to 2 for visualisation"
+      ]
+    ]
+  },
+  "enginePage": {
+    "title": "An engine for finding a job",
+    "description": "Personal project: an engine that reads openings on company career sites, filters and scores them, and drafts applications.",
+    "back": "Back to the home page",
+    "lead": "A personal project, started in December 2026 and used for my own search.",
+    "problem": [
+      "The problem",
+      [
+        "Openings are spread over dozens of sites. Many ask for several years of experience, are in another city or turn out to be internships. I wanted to spend my time on applications, not on sorting."
+      ]
+    ],
+    "why": [
+      "Rules before AI",
+      [
+        "A language model costs money and can be wrong. So the engine starts with plain rules: contract, place, experience, type of role. The model only reads what is left, and every requirement it reports must quote a sentence from the posting. A script checks that the sentence is really there."
+      ]
+    ],
+    "stepsTitle": "From the opening to the draft",
+    "steps": [
+      [
+        "Search",
+        "A script queries the public feeds of career sites, slowly and without duplicates. Sites whose terms forbid robots are left out."
+      ],
+      [
+        "Filter",
+        "Rules set aside the openings that don’t fit. Each rejection keeps its reason and the sentence behind it."
+      ],
+      [
+        "Score",
+        "The model extracts what the posting asks for. The score out of 100 is worked out by a script, not by the model."
+      ],
+      [
+        "Write",
+        "When I ask, it adapts my CV and letter, using only a list of verified facts."
+      ],
+      [
+        "Check",
+        "A second pass looks for any figure, tool or title missing from that list. A doubtful draft is blocked."
+      ]
+    ],
+    "role": [
+      "What it does not do",
+      [
+        "It sends nothing. It can prefill a form, but it stops before the submit button and leaves questions about salary, availability or the right to work blank.",
+        "The text of a posting is treated as data, never as an instruction: a posting that tried to give the model orders could not trigger anything."
+      ]
+    ],
+    "result": [
+      "How it is built",
+      [
+        "It starts from an open-source project, ai-job-search (MIT licence). I defined the target employers, the filter criteria, the scoring and the checks, then developed it with the help of AI.",
+        "It runs on my computer once a week. The code and my application data stay private, but I am happy to talk about it in an interview."
+      ]
+    ],
+    "toolsList": "Python, JavaScript, Playwright, language models, XeLaTeX",
+    "figsTitle": "The first full search",
+    "figs": [
+      [
+        "7,100",
+        "openings read, in December 2026"
+      ],
+      [
+        "51",
+        "employers followed"
+      ],
+      [
+        "97%",
+        "of openings set aside by rules, without AI"
+      ],
+      [
+        "40",
+        "openings scored a day at most, to limit the cost"
       ]
     ]
   }

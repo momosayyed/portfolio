@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Graph from './Graph.astro';
+import Funnel from './Funnel.astro';
 import Figures from './Figures.astro';
 const { t } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
@@ -65,6 +66,18 @@ const name = [['Mohammad', 'محمد'], ['Alsayyed', 'السيد'], ['Ahmad', '�
           <p><a class="more" href={base + t.project.path}>{t.project.link}</a></p>
         </div>
         <figure><Graph p={t.project} /><figcaption>{t.project.figure}</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="project plain">
+      <div class="wrap">
+        <div>
+          <h2>{t.engine.title}</h2>
+          {t.engine.text.map((p) => <p>{p}</p>)}
+          <p class="stack"><span>{t.exp.tools}</span> {t.engine.stack}</p>
+          <p><a class="more" href={base + t.engine.path}>{t.engine.link}</a></p>
+        </div>
+        <figure><Funnel p={t.engine} /><figcaption>{t.engine.figure}</figcaption></figure>
       </div>
     </section>
 

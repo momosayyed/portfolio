@@ -1,0 +1,17 @@
+---
+// Schéma d'illustration : beaucoup d'offres, quelques-unes passent les filtres, peu méritent une candidature. Dessiné à la construction, sans script.
+const { p } = Astro.props;
+const passed = [17, 31, 46, 58, 69, 83, 94, 108, 122];
+const kept = [31, 69, 108];
+const at = (i) => ({ x: 22 + (i % 10) * 21, y: 22 + Math.floor(i / 10) * 26 });
+const mid = passed.map((i, n) => ({ i, x: 355, y: 36 + n * 35 }));
+const last = kept.map((i, n) => ({ i, x: 505, y: 106 + n * 70 }));
+---
+<svg viewBox="0 0 560 390" role="img" aria-label={p.figure}>
+  <g class="links">{mid.map((m) => <line x1={at(m.i).x} y1={at(m.i).y} x2={m.x} y2={m.y} />)}</g>
+  <g class="kept-links">{last.map((l) => { const m = mid.find((x) => x.i === l.i); return <line x1={m.x} y1={m.y} x2={l.x} y2={l.y} />; })}</g>
+  <g class="out">{Array.from({ length: 130 }, (_, i) => i).filter((i) => !passed.includes(i)).map((i) => <circle cx={at(i).x} cy={at(i).y} r="6" />)}</g>
+  <g class="nodes">{[...passed.map(at), ...mid].map((c) => <circle cx={c.x} cy={c.y} r="7" />)}</g>
+  <g class="ips">{last.map((l) => <rect x={l.x - 13} y={l.y - 13} width="26" height="26" />)}</g>
+  <g class="axis">{[[116, p.found], [355, p.passed], [505, p.kept]].map(([x, label]) => <text x={x} y="380" text-anchor="middle">{label}</text>)}</g>
+</svg>
