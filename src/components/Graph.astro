@@ -1,0 +1,17 @@
+---
+// Schéma d'illustration : comptes (ronds) et adresses IP (carrés). Dessiné à la construction, sans script.
+const { p } = Astro.props;
+const f = (n) => Number(n.toFixed(1));
+const normal = [[70, 70, 3, 0.3], [185, 60, 2, 2.2], [95, 190, 4, 1.1], [205, 200, 1, 0.4], [70, 305, 2, 5.2], [195, 315, 3, 0.2]]
+  .map(([x, y, n, a0]) => ({ x, y, acc: Array.from({ length: n }, (_, i) => { const a = a0 + (i * Math.PI * 2) / n; return { x: f(x + Math.cos(a) * 42), y: f(y + Math.sin(a) * 42) }; }) }));
+const bad = { x: 420, y: 190 };
+const many = Array.from({ length: 22 }, (_, i) => { const a = (i * Math.PI * 2) / 22 + 0.14, r = i % 2 ? 128 : 96; return { x: f(bad.x + Math.cos(a) * r), y: f(bad.y + Math.sin(a) * r) }; });
+---
+<svg viewBox="0 0 560 390" role="img" aria-label={p.figure}>
+  <g class="links">{normal.flatMap((n) => n.acc.map((c) => <line x1={n.x} y1={n.y} x2={c.x} y2={c.y} />))}</g>
+  <g class="odd-links">{many.map((c) => <line x1={bad.x} y1={bad.y} x2={c.x} y2={c.y} />)}</g>
+  <g class="nodes">{[...normal.flatMap((n) => n.acc), ...many].map((c) => <circle cx={c.x} cy={c.y} r="6" />)}</g>
+  <g class="ips">{normal.map((n) => <rect x={n.x - 9} y={n.y - 9} width="18" height="18" />)}</g>
+  <rect class="bad" x={bad.x - 17} y={bad.y - 17} width="34" height="34" />
+</svg>
+<p class="key" aria-hidden="true"><span><i class="sq"></i>{p.ip}</span><span><i class="dot"></i>{p.acc}</span></p>

@@ -1,0 +1,16 @@
+{
+  "name": "portfolio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check:private": "node scripts/check-private.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^6.0.1",
+    "@fontsource-variable/kufam": "^6.0.1",
+    "astro": "^7.5.3"
+  }
+}

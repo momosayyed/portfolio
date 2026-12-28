@@ -1,0 +1,291 @@
+{
+  "lang": "en",
+  "otherLang": "fr",
+  "otherLabel": "Français",
+  "otherPath": "",
+  "title": "Mohammad Alsayyed Ahmad, data engineer",
+  "description": "Data engineer, Télécom Saint-Étienne graduate, previously at L’Oréal, Orange and Actemium. From the business need to the pipeline and the dashboard.",
+  "skip": "Skip to content",
+  "navLabel": "Page sections",
+  "nav": [
+    [
+      "methode",
+      "What I do"
+    ],
+    [
+      "parcours",
+      "Experience"
+    ],
+    [
+      "projet",
+      "Project"
+    ],
+    [
+      "contact",
+      "Contact"
+    ]
+  ],
+  "lead": "Data engineer, on the business side and in the code. I start from the question a team is asking and go all the way to the pipelines and dashboards that answer it.",
+  "seek": "I graduated in 2026 and I’m looking for a job in Paris, Lyon, Marseille or Bordeaux. I work in French, English and Arabic.",
+  "cvFile": "CV-Mohammad-Alsayyed-Ahmad-EN.pdf",
+  "cvLabel": "Download my CV",
+  "mailLabel": "Email me",
+  "steps": {
+    "title": "From the question to the answer",
+    "intro": "Depending on the job, I’ve held one end of this chain or the other. That’s why I can talk to both teams.",
+    "items": [
+      [
+        "Understand",
+        "At L’Oréal, I gathered what business teams needed and wrote it up as user stories, with acceptance criteria, for 12 engineers."
+      ],
+      [
+        "Build",
+        "At Orange, my Airflow pipelines loaded subscribers’ mobile usage data into BigQuery. Manual processing dropped by 40%."
+      ],
+      [
+        "Check",
+        "At Actemium, I used SQL to clean and consolidate over a million rows from several sources. At Orange, I tested the data in BigQuery."
+      ],
+      [
+        "Deliver",
+        "Orange used my Looker dashboards to target its campaigns. The ones based on the churn analysis raised service adoption by 15%."
+      ]
+    ]
+  },
+  "exp": {
+    "title": "Experience",
+    "tools": "Tools",
+    "items": [
+      {
+        "org": "L’Oréal",
+        "role": "Data project manager, Product Lead apprentice",
+        "dates": "September 2025 – September 2026",
+        "place": "Paris, Digital & Marketing division",
+        "text": [
+          "I ran at least four projects in parallel on the group’s data platform, with a team of offshore engineers. I led the Agile ceremonies, built the roadmaps and prioritised the backlog by value and feasibility.",
+          "I also built applications on Google Cloud for the business teams, including a KPI repository adopted by the division.",
+          "I specified the social media data collection too, for the group’s brands and their competitors."
+        ],
+        "stack": "BigQuery, Firestore, TypeScript, SQL, Power BI",
+        "figs": [
+          [
+            "12",
+            "engineers coordinated"
+          ],
+          [
+            "800+",
+            "KPI definitions in one place"
+          ],
+          [
+            "100+",
+            "social accounts covered"
+          ]
+        ]
+      },
+      {
+        "org": "Orange",
+        "role": "Data engineer intern, AI & Big Data",
+        "dates": "May – July 2024",
+        "place": "Amman, Jordan",
+        "text": [
+          "I designed Airflow pipelines that extract mobile usage data, transform it in SQL and load it into BigQuery.",
+          "I then analysed that data to spot subscribers who were likely to leave, and built the dashboards business teams used for their campaigns."
+        ],
+        "stack": "Airflow, SQL, BigQuery, Looker",
+        "figs": [
+          [
+            "−40%",
+            "manual processing"
+          ],
+          [
+            "+15%",
+            "service adoption"
+          ]
+        ]
+      },
+      {
+        "org": "Actemium Lyon",
+        "role": "Data analyst intern, Data Analytics & BI",
+        "dates": "April – July 2022",
+        "place": "For a pharmaceutical client",
+        "text": [
+          "I developed the SQL views that prepare the client’s master data, then migrated several departments’ dashboards from QlikSense to Power BI."
+        ],
+        "stack": "SQL, Power BI, QlikSense",
+        "figs": [
+          [
+            "1M+",
+            "rows cleaned and consolidated"
+          ]
+        ]
+      },
+      {
+        "org": "Student Union of Télécom Saint-Étienne",
+        "role": "President",
+        "dates": "April 2023 – April 2024",
+        "place": "Saint-Étienne",
+        "text": [
+          "I led the team that brings the student associations together, with the school’s official store and its events."
+        ],
+        "figs": [
+          [
+            "20",
+            "members"
+          ],
+          [
+            "€40,000",
+            "annual budget"
+          ]
+        ]
+      }
+    ]
+  },
+  "project": {
+    "title": "Spotting suspicious logins with a graph",
+    "text": [
+      "When passwords leak, bots try them in bulk on other services. For a company that specialises in customer identity and access management (CIAM), we looked for those attempts in real, anonymised login logs.",
+      "I developed a graph neural network, a GAT, and implemented Isolation Forest to detect the anomalies."
+    ],
+    "stack": "Python, PyTorch, PyTorch Geometric, Isolation Forest",
+    "link": "See the project in detail",
+    "path": "en/projects/suspicious-logins/",
+    "figure": "Illustration. On the left, IP addresses used by a few accounts each. On the right, a single address trying many of them.",
+    "ip": "IP address",
+    "acc": "accounts"
+  },
+  "about": {
+    "eduTitle": "Education",
+    "edu": [
+      "Télécom Saint-Étienne",
+      "Engineering degree, MSc in computer science and networks, Big Data track. 2023 – 2026, GPA 3.8/4.",
+      "Machine learning, data mining, databases, advanced algorithms, stochastic calculus, project management."
+    ],
+    "langTitle": "Languages",
+    "langs": [
+      [
+        "French",
+        "native"
+      ],
+      [
+        "Arabic",
+        "native"
+      ],
+      [
+        "English",
+        "fluent"
+      ],
+      [
+        "Spanish",
+        "intermediate"
+      ]
+    ],
+    "skillTitle": "Tools",
+    "skills": [
+      [
+        "Data",
+        "SQL, Python, Airflow, BigQuery"
+      ],
+      [
+        "Machine learning",
+        "PyTorch, PyTorch Geometric, anomaly detection"
+      ],
+      [
+        "Cloud and development",
+        "Google Cloud, Firestore, TypeScript, Java, Docker, Git"
+      ],
+      [
+        "Visualisation",
+        "Power BI, Looker, Tableau, QlikSense"
+      ],
+      [
+        "Project",
+        "Scrum, roadmaps, user stories, prioritisation"
+      ]
+    ]
+  },
+  "contact": {
+    "title": "A job, a question?",
+    "text": "Email is the easiest way to reach me. I’m on LinkedIn too."
+  },
+  "notFound": [
+    "This page doesn’t exist",
+    "Back to the home page"
+  ],
+  "projectPage": {
+    "title": "Spotting suspicious logins with a graph",
+    "description": "Engineering school team project: detecting credential stuffing in unlabelled login logs with graph neural networks.",
+    "back": "Back to the home page",
+    "lead": "A team project at Télécom Saint-⁠Étienne, from May to June 2025, for a company that specialises in customer identity and access management (CIAM).",
+    "problem": [
+      "The problem",
+      [
+        "A data breach leaks email addresses and passwords. Bots then try them in bulk on other services. Wherever someone reused the same password, the attacker gets in. This is credential stuffing.",
+        "The client wanted to know whether graph neural networks could help spot these attempts. It gave us real, anonymised login logs, but without labels: nothing said which logins were attacks."
+      ]
+    ],
+    "why": [
+      "Why a graph",
+      [
+        "One log line says little: an account, an IP address, a device, a time. Suspicious behaviour shows up in the links, for example when a single address touches many accounts."
+      ]
+    ],
+    "stepsTitle": "From the log to the alert",
+    "steps": [
+      [
+        "Clean",
+        "We removed incomplete rows, then split the data: 80% for training, 10% for validation, 10% for testing."
+      ],
+      [
+        "Connect",
+        "Each account and each IP address becomes a node. Each login becomes a link between the two."
+      ],
+      [
+        "Describe",
+        "For each node, we computed its frequency, its usual login hours and how many different partners it has."
+      ],
+      [
+        "Learn",
+        "Two models trained on the same data, a GAT and a VGAE, sum up each node as a vector."
+      ],
+      [
+        "Spot",
+        "Isolation Forest, HDBSCAN, the silhouette score and a reconstruction threshold bring out different kinds of anomaly."
+      ]
+    ],
+    "role": [
+      "My role",
+      [
+        "We were two pairs. In mine, I developed the whole GAT model (Graph Attention Network) and implemented Isolation Forest for anomaly detection.",
+        "In a GAT, each node learns which neighbours matter most to it. The other pair worked on the VGAE, and we compared the two approaches at the end."
+      ]
+    ],
+    "attFigure": "Illustration. The thicker the line, the more that neighbour weighs in the result.",
+    "result": [
+      "What we delivered",
+      [
+        "A ranking of the most suspicious anomalies according to the model, a two-dimensional view of the behaviours it learned, and technical and user documentation.",
+        "The main difficulty was the lack of labels: we had no list of known attacks to check the alerts against."
+      ]
+    ],
+    "toolsList": "Python, PyTorch, PyTorch Geometric, Isolation Forest, HDBSCAN, t-⁠SNE, Jupyter",
+    "figsTitle": "The project in numbers",
+    "figs": [
+      [
+        "4",
+        "one-week sprints"
+      ],
+      [
+        "2",
+        "models compared, GAT and VGAE"
+      ],
+      [
+        "4",
+        "anomaly detection methods"
+      ],
+      [
+        "64",
+        "dimensions per vector, reduced to 2 for visualisation"
+      ]
+    ]
+  }
+}

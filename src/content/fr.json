@@ -1,0 +1,291 @@
+{
+  "lang": "fr",
+  "otherLang": "en",
+  "otherLabel": "English",
+  "otherPath": "en/",
+  "title": "Mohammad Alsayyed Ahmad, ingénieur data",
+  "description": "Ingénieur data diplômé de Télécom Saint-Étienne, passé par L’Oréal, Orange et Actemium. Du besoin métier au pipeline, jusqu’au tableau de bord.",
+  "skip": "Aller au contenu",
+  "navLabel": "Sections de la page",
+  "nav": [
+    [
+      "methode",
+      "Ce que je fais"
+    ],
+    [
+      "parcours",
+      "Parcours"
+    ],
+    [
+      "projet",
+      "Projet"
+    ],
+    [
+      "contact",
+      "Contact"
+    ]
+  ],
+  "lead": "Ingénieur data, côté métier et côté code. Je pars de la question que se pose une équipe et je vais jusqu’aux pipelines et aux tableaux de bord qui y répondent.",
+  "seek": "Diplômé en 2026, je cherche un poste à Paris, Lyon, Marseille ou Bordeaux. Je travaille en français, en anglais et en arabe.",
+  "cvFile": "CV-Mohammad-Alsayyed-Ahmad-FR.pdf",
+  "cvLabel": "Télécharger mon CV",
+  "mailLabel": "M’écrire",
+  "steps": {
+    "title": "De la question à la réponse",
+    "intro": "Selon le poste, j’ai tenu un bout ou l’autre de cette chaîne. C’est ce qui me permet de parler aux deux équipes.",
+    "items": [
+      [
+        "Comprendre",
+        "Chez L’Oréal, je recueillais les besoins des équipes métier et je les écrivais sous forme de user stories, avec des critères d’acceptation, pour 12 ingénieurs."
+      ],
+      [
+        "Construire",
+        "Chez Orange, mes pipelines Airflow chargeaient dans BigQuery les données d’usage mobile des abonnés. Le traitement manuel a baissé de 40 %."
+      ],
+      [
+        "Vérifier",
+        "Chez Actemium, j’ai nettoyé et consolidé en SQL plus d’un million de lignes venues de plusieurs sources. Chez Orange, je testais les données sous BigQuery."
+      ],
+      [
+        "Restituer",
+        "Mes tableaux de bord Looker servaient à cibler les campagnes d’Orange. Celles issues de l’analyse du churn ont augmenté l’adoption du service de 15 %."
+      ]
+    ]
+  },
+  "exp": {
+    "title": "Parcours",
+    "tools": "Outils",
+    "items": [
+      {
+        "org": "L’Oréal",
+        "role": "Chef de projet data, Product Lead en alternance",
+        "dates": "Septembre 2025 – septembre 2026",
+        "place": "Paris, division Digital & Marketing",
+        "text": [
+          "Je pilotais au moins quatre projets en parallèle sur la plateforme data du groupe, avec une équipe d’ingénieurs offshore. J’animais les cérémonies Agile, je construisais les roadmaps et je priorisais le backlog selon la valeur et la faisabilité.",
+          "J’ai aussi développé des applications sur Google Cloud pour les métiers, dont un référentiel de KPI adopté par la division.",
+          "Autre chantier : spécifier la collecte des données des réseaux sociaux, pour les marques du groupe et leurs concurrents."
+        ],
+        "stack": "BigQuery, Firestore, TypeScript, SQL, Power BI",
+        "figs": [
+          [
+            "12",
+            "ingénieurs coordonnés"
+          ],
+          [
+            "800+",
+            "définitions de KPI réunies"
+          ],
+          [
+            "100+",
+            "comptes sociaux suivis"
+          ]
+        ]
+      },
+      {
+        "org": "Orange",
+        "role": "Stagiaire data engineer, IA & Big Data",
+        "dates": "Mai – juillet 2024",
+        "place": "Amman, Jordanie",
+        "text": [
+          "J’ai conçu des pipelines Airflow qui extraient les données d’usage mobile, les transforment en SQL et les chargent dans BigQuery.",
+          "J’ai ensuite analysé ces données pour repérer les abonnés qui risquaient de partir, puis construit les tableaux de bord que les équipes métier utilisaient pour leurs campagnes."
+        ],
+        "stack": "Airflow, SQL, BigQuery, Looker",
+        "figs": [
+          [
+            "−40 %",
+            "de traitement manuel"
+          ],
+          [
+            "+15 %",
+            "d’adoption du service"
+          ]
+        ]
+      },
+      {
+        "org": "Actemium Lyon",
+        "role": "Stagiaire data analyst, Data Analytics & BI",
+        "dates": "Avril – juillet 2022",
+        "place": "Pour un client pharmaceutique",
+        "text": [
+          "J’ai développé les vues SQL qui préparent les données de référence du client, puis migré les tableaux de bord de plusieurs départements de QlikSense vers Power BI."
+        ],
+        "stack": "SQL, Power BI, QlikSense",
+        "figs": [
+          [
+            "1 M+",
+            "lignes nettoyées et consolidées"
+          ]
+        ]
+      },
+      {
+        "org": "Fédération des associations de Télécom Saint-Étienne",
+        "role": "Président",
+        "dates": "Avril 2023 – avril 2024",
+        "place": "Saint-Étienne",
+        "text": [
+          "J’ai dirigé l’équipe qui fédère les associations étudiantes, avec la boutique officielle de l’école et ses événements."
+        ],
+        "figs": [
+          [
+            "20",
+            "membres"
+          ],
+          [
+            "40 000 €",
+            "de budget annuel"
+          ]
+        ]
+      }
+    ]
+  },
+  "project": {
+    "title": "Repérer des connexions suspectes avec un graphe",
+    "text": [
+      "Quand des mots de passe fuitent, des robots les essaient en masse sur d’autres services. Pour une entreprise spécialisée dans la gestion des identités et des accès clients (CIAM), nous avons cherché ces tentatives dans des journaux de connexion réels et anonymisés.",
+      "J’ai développé un réseau de neurones sur graphe, un GAT, et implémenté Isolation Forest pour détecter les anomalies."
+    ],
+    "stack": "Python, PyTorch, PyTorch Geometric, Isolation Forest",
+    "link": "Voir le projet en détail",
+    "path": "projets/connexions-suspectes/",
+    "figure": "Schéma d’illustration. À gauche, des adresses IP utilisées par quelques comptes chacune. À droite, une seule adresse qui en essaie beaucoup.",
+    "ip": "adresse IP",
+    "acc": "comptes"
+  },
+  "about": {
+    "eduTitle": "Formation",
+    "edu": [
+      "Télécom Saint-Étienne",
+      "Diplôme d’ingénieur, master en informatique et réseaux, spécialité Big Data. 2023 – 2026, GPA 3,8/4.",
+      "Machine learning, data mining, bases de données, algorithmique avancée, calcul stochastique, gestion de projet."
+    ],
+    "langTitle": "Langues",
+    "langs": [
+      [
+        "Français",
+        "langue maternelle"
+      ],
+      [
+        "Arabe",
+        "langue maternelle"
+      ],
+      [
+        "Anglais",
+        "courant"
+      ],
+      [
+        "Espagnol",
+        "intermédiaire"
+      ]
+    ],
+    "skillTitle": "Outils",
+    "skills": [
+      [
+        "Données",
+        "SQL, Python, Airflow, BigQuery"
+      ],
+      [
+        "Machine learning",
+        "PyTorch, PyTorch Geometric, détection d’anomalies"
+      ],
+      [
+        "Cloud et développement",
+        "Google Cloud, Firestore, TypeScript, Java, Docker, Git"
+      ],
+      [
+        "Visualisation",
+        "Power BI, Looker, Tableau, QlikSense"
+      ],
+      [
+        "Projet",
+        "Scrum, roadmap, user stories, priorisation"
+      ]
+    ]
+  },
+  "contact": {
+    "title": "Un poste, une question ?",
+    "text": "Le plus simple est de m’écrire par mail. Je suis aussi sur LinkedIn."
+  },
+  "notFound": [
+    "Cette page n’existe pas",
+    "Revenir à l’accueil"
+  ],
+  "projectPage": {
+    "title": "Repérer des connexions suspectes avec un graphe",
+    "description": "Projet d’école en équipe : détecter le credential stuffing dans des journaux de connexion sans étiquettes, avec des réseaux de neurones sur graphes.",
+    "back": "Retour à l’accueil",
+    "lead": "Projet d’école mené en équipe à Télécom Saint-⁠Étienne, de mai à juin 2025, pour une entreprise spécialisée dans la gestion des identités et des accès clients (CIAM).",
+    "problem": [
+      "Le problème",
+      [
+        "Une fuite de données révèle des adresses e-mail et des mots de passe. Des robots les essaient ensuite en masse sur d’autres services. Partout où quelqu’un a réutilisé le même mot de passe, l’attaquant entre. C’est le credential stuffing.",
+        "Le client voulait savoir si des réseaux de neurones sur graphes pouvaient aider à repérer ces tentatives. Il nous a confié des journaux de connexion réels et anonymisés, mais sans étiquettes : rien n’indiquait lesquelles étaient des attaques."
+      ]
+    ],
+    "why": [
+      "Pourquoi un graphe",
+      [
+        "Une ligne de journal dit peu de chose : un compte, une adresse IP, un appareil, une heure. Le comportement suspect apparaît dans les liens, par exemple quand une même adresse touche beaucoup de comptes."
+      ]
+    ],
+    "stepsTitle": "Du journal à l’alerte",
+    "steps": [
+      [
+        "Nettoyer",
+        "Nous avons retiré les lignes incomplètes, puis séparé les données : 80 % pour l’entraînement, 10 % pour la validation, 10 % pour le test."
+      ],
+      [
+        "Relier",
+        "Chaque compte et chaque adresse IP devient un nœud. Chaque connexion devient un lien entre les deux."
+      ],
+      [
+        "Décrire",
+        "Pour chaque nœud, nous avons calculé sa fréquence, ses heures de connexion habituelles et le nombre de partenaires différents."
+      ],
+      [
+        "Apprendre",
+        "Deux modèles entraînés sur les mêmes données, un GAT et un VGAE, résument chaque nœud en un vecteur."
+      ],
+      [
+        "Repérer",
+        "Isolation Forest, HDBSCAN, le score de silhouette et un seuil de reconstruction font ressortir différents types d’anomalies."
+      ]
+    ],
+    "role": [
+      "Mon rôle",
+      [
+        "Nous étions deux binômes. Dans le mien, j’ai développé l’intégralité du modèle GAT (Graph Attention Network) et implémenté Isolation Forest pour la détection d’anomalies.",
+        "Dans un GAT, chaque nœud apprend quels voisins comptent le plus pour lui. L’autre binôme travaillait sur le VGAE, et nous avons comparé les deux approches à la fin."
+      ]
+    ],
+    "attFigure": "Schéma d’illustration. Plus le trait est épais, plus ce voisin pèse dans le résultat.",
+    "result": [
+      "Ce que nous avons livré",
+      [
+        "Un classement des anomalies les plus suspectes selon le modèle, une visualisation en deux dimensions des comportements appris, et une documentation technique et utilisateur.",
+        "La principale difficulté était l’absence d’étiquettes : nous n’avions pas de liste d’attaques connues pour vérifier les alertes."
+      ]
+    ],
+    "toolsList": "Python, PyTorch, PyTorch Geometric, Isolation Forest, HDBSCAN, t-⁠SNE, Jupyter",
+    "figsTitle": "Le projet en chiffres",
+    "figs": [
+      [
+        "4",
+        "sprints d’une semaine"
+      ],
+      [
+        "2",
+        "modèles comparés, GAT et VGAE"
+      ],
+      [
+        "4",
+        "méthodes de détection d’anomalies"
+      ],
+      [
+        "64",
+        "dimensions par vecteur, réduites à 2 pour la visualisation"
+      ]
+    ]
+  }
+}

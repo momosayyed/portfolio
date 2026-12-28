@@ -1,0 +1,10 @@
+---
+// Schéma d'illustration : l'épaisseur du trait figure le poids d'attention du voisin.
+const { label } = Astro.props;
+const n = [[70, 60, 3], [225, 38, 13], [390, 85, 5], [400, 235, 9], [215, 275, 2], [60, 215, 6]];
+---
+<svg viewBox="0 0 460 310" role="img" aria-label={label}>
+  {n.map(([x, y, w]) => <line x1="230" y1="155" x2={x} y2={y} stroke-width={w} class="att" />)}
+  <g class="nodes">{n.map(([x, y]) => <circle cx={x} cy={y} r="13" />)}</g>
+  <g class="odd"><circle cx="230" cy="155" r="24" /></g>
+</svg>

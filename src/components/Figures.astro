@@ -1,0 +1,4 @@
+---
+const { items } = Astro.props;
+---
+<dl class="figs">{items.map(([n, label]) => <div><dt>{n}</dt><dd>{label}</dd></div>)}</dl>

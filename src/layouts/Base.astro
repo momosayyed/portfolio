@@ -1,0 +1,36 @@
+---
+import '@fontsource-variable/kufam';
+import '@fontsource-variable/hanken-grotesk';
+import '../styles/site.css';
+const { t, index = true, paths = { fr: '', en: 'en/' } } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const abs = (p) => (Astro.site ? new URL(base + p, Astro.site).href : null);
+---
+<!doctype html>
+<html lang={t.lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{t.title}</title>
+  <meta name="description" content={t.description} />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#3331CB" />
+  {!index && <meta name="robots" content="noindex" />}
+  <link rel="icon" type="image/svg+xml" href={base + 'favicon.svg'} />
+  {index && Astro.site && <>
+    <link rel="canonical" href={abs(paths[t.lang])} />
+    <link rel="alternate" hreflang="fr" href={abs(paths.fr)} />
+    <link rel="alternate" hreflang="en" href={abs(paths.en)} />
+    <meta property="og:url" content={abs(paths[t.lang])} />
+    <meta property="og:image" content={abs('partage.png')} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </>}
+  <meta property="og:title" content={t.title} />
+  <meta property="og:description" content={t.description} />
+  <meta property="og:type" content="website" />
+</head>
+<body>
+  <a class="skip" href="#contenu">{t.skip}</a>
+  <slot />
+</body>
+</html>

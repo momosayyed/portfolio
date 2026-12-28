@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import Graph from './Graph.astro';
+import Figures from './Figures.astro';
+const { t } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const mail = 'mailto:mohammad.alsayyedahmad@gmail.com';
+const linkedin = 'https://www.linkedin.com/in/mohammad-alsayyed-ahmad-2934b0221';
+const name = [['Mohammad', 'محمد'], ['Alsayyed', 'السيد'], ['Ahmad', 'أحمد']];
+---
+<Base t={t}>
+  <header class="hero">
+    <nav class="top wrap" aria-label={t.navLabel}>
+      <ul>{t.nav.map(([id, label]) => <li><a href={'#' + id}>{label}</a></li>)}</ul>
+      <a class="lang" href={base + t.otherPath} lang={t.otherLang} hreflang={t.otherLang}>{t.otherLabel}</a>
+    </nav>
+    <div class="wrap">
+      <h1 class="sr">Mohammad Alsayyed Ahmad <span lang="ar" dir="rtl">محمد السيد أحمد</span></h1>
+      <div class="name" aria-hidden="true">
+        {name.map(([la, ar]) => <div class="row"><span>{la}</span><i></i><span lang="ar" dir="rtl">{ar}</span></div>)}
+      </div>
+      <div class="intro">
+        <p class="lead">{t.lead}</p>
+        <div>
+          <p>{t.seek}</p>
+          <p class="actions">
+            <a class="button" href={base + 'cv/' + t.cvFile} download>{t.cvLabel}</a>
+            <a href={mail}>{t.mailLabel}</a>
+            <a href={linkedin}>LinkedIn</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section id="methode" class="wrap">
+      <h2>{t.steps.title}</h2>
+      <p class="under">{t.steps.intro}</p>
+      <ol class="chain">{t.steps.items.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ol>
+    </section>
+
+    <section id="parcours" class="wrap">
+      <h2>{t.exp.title}</h2>
+      {t.exp.items.map((e) => (
+        <article class="job">
+          <div class="when"><p>{e.dates}</p><p>{e.place}</p></div>
+          <div>
+            <h3>{e.org}</h3>
+            <p class="role">{e.role}</p>
+            <Figures items={e.figs} />
+            {e.text.map((p) => <p>{p}</p>)}
+            {e.stack && <p class="stack"><span>{t.exp.tools}</span> {e.stack}</p>}
+          </div>
+        </article>
+      ))}
+    </section>
+
+    <section id="projet" class="project">
+      <div class="wrap">
+        <div>
+          <h2>{t.project.title}</h2>
+          {t.project.text.map((p) => <p>{p}</p>)}
+          <p class="stack"><span>{t.exp.tools}</span> {t.project.stack}</p>
+          <p><a class="more" href={base + t.project.path}>{t.project.link}</a></p>
+        </div>
+        <figure><Graph p={t.project} /><figcaption>{t.project.figure}</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="wrap about">
+      <div>
+        <h2>{t.about.eduTitle}</h2>
+        <h3>{t.about.edu[0]}</h3>
+        <p>{t.about.edu[1]}</p><p>{t.about.edu[2]}</p>
+      </div>
+      <div>
+        <h2>{t.about.langTitle}</h2>
+        <dl>{t.about.langs.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+      </div>
+      <div>
+        <h2>{t.about.skillTitle}</h2>
+        <dl class="tall">{t.about.skills.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>{t.contact.title}</h2>
+      <p>{t.contact.text}</p>
+      <p class="actions"><a class="button" href={mail}>mohammad.alsayyedahmad@gmail.com</a><a href={linkedin}>LinkedIn</a></p>
+    </div>
+  </footer>
+</Base>
